@@ -1,0 +1,116 @@
+#userNameBox {
+    -fx-background-color: #1f2123;
+    -fx-alignment: center;
+}
+
+#userNameBox .label {
+    -fx-text-fill: white;
+}
+
+#userNameBox .button {
+    -fx-background-color: #0080ff;
+    -fx-text-fill: white;
+    -fx-padding: 10 15;
+    -fx-cursor: hand;
+}
+
+#userNameBox .button:hover {
+    -fx-background-color: #2d92f4;
+}
+
+#chatMessagesList {
+    -fx-background-image: url("bg.png");
+    -fx-background-size: cover;
+    -fx-faint-focus-color: transparent;
+    -fx-focus-color: transparent;
+}
+#chatMessagesList .list-cell {
+    -fx-background-color: transparent;
+}
+
+.list-cell.server-message {
+    -fx-text-fill: #605151;
+}
+
+.list-cell.private-message {
+    -fx-text-fill: #ffcc04;
+}
+
+#usersOn {
+    -fx-background-color: #252526;
+    -fx-border-color: #1f2123;
+}
+
+#activeUsersLabel {
+    -fx-text-fill: white;
+    -fx-alignment: center;
+}
+
+.list-cell.coordinator {
+    -fx-font-weight: bold;
+    -fx-text-fill: #7bc803;
+}
+
+.text-field {
+    -fx-background-color: #333;
+    -fx-text-fill: white;
+    -fx-pref-width: 300;
+}
+
+.button{
+    -fx-background-color: #0080ff;
+    -fx-text-fill: white;
+    -fx-cursor: hand;
+    -fx-padding: 5;
+}
+
+.button:hover {
+    -fx-background-color: #2d92f4;
+}
+
+
+#quitButton {
+    -fx-background-color: #ff3939;
+    -fx-padding: 5;
+}
+
+#quitButton:hover {
+    -fx-background-color: #d46b6b;
+}
+
+#inputBox {
+    -fx-padding: 5;
+}
+
+#chatBox {
+    -fx-padding: 5;
+}
+
+.list-cell {
+    -fx-background-color: #252526;
+    -fx-text-fill: white;
+}
+
+.split-pane {
+    -fx-background-color: #1f2123;
+}
+
+.my-message-box {
+    -fx-background-color: #1f2123;
+    -fx-alignment: center;
+}
+
+.my-message-label {
+    -fx-text-fill: white;
+}
+
+.my-message-button {
+    -fx-background-color: #0080ff;
+    -fx-text-fill: white;
+    -fx-padding: 10 15;
+    -fx-cursor: hand;
+}
+
+.my-message-button:hover {
+    -fx-background-color: #2d92f4;
+}
