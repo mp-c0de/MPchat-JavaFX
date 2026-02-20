@@ -7,11 +7,11 @@
 
 ---
 
-## 📋 Overview
+## Overview
 
 MPchat is a **multi-client chat application** built with JavaFX, demonstrating concurrent networking, server-client architecture, and GUI development in Java. The application supports multiple simultaneous client connections with a custom-styled graphical interface.
 
-### ✨ Key Features
+### Key Features
 
 - **Multi-threaded Server** - Handles multiple concurrent client connections
 - **JavaFX GUI** - Modern graphical interface with custom styling
@@ -21,7 +21,7 @@ MPchat is a **multi-client chat application** built with JavaFX, demonstrating c
 
 ---
 
-## 🛠️ Technical Stack
+## Technical Stack
 
 - **Language:** Java (OpenJDK 23.0.2)
 - **GUI Framework:** JavaFX 23.0.2
@@ -31,7 +31,7 @@ MPchat is a **multi-client chat application** built with JavaFX, demonstrating c
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 MPchat/
@@ -49,7 +49,7 @@ MPchat/
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -100,7 +100,7 @@ This executes the JUnit test suite for the server functionality.
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 ### Server Design
 
@@ -123,7 +123,7 @@ The JavaFX client provides:
 
 ---
 
-## 🧪 Testing
+## Testing
 
 The project includes a comprehensive JUnit test suite (`ServerTest.java`) that verifies:
 
@@ -139,7 +139,7 @@ bash runtests.sh
 
 ---
 
-## 📸 Features Demonstrated
+## Features Demonstrated
 
 ### Concurrent Connections
 - Multiple clients can connect simultaneously
@@ -158,7 +158,7 @@ bash runtests.sh
 
 ---
 
-## 🎓 Learning Outcomes
+## Learning Outcomes
 
 This project demonstrates proficiency in:
 
@@ -170,7 +170,7 @@ This project demonstrates proficiency in:
 
 ---
 
-## 📝 Development Notes
+## Development Notes
 
 ### Tested Environment
 - **OS:** macOS Sequoia 15.3.2
@@ -192,19 +192,20 @@ This project demonstrates proficiency in:
 
 ---
 
-## 📄 License
+## License
 
 This project was created for academic purposes as part of university coursework.
 
 ---
 
-## 👤 Author
+## Author
 
 **Martynas Prascevicius**
-📧 Email: mpcode@icloud.com
-💼 LinkedIn: [linkedin.com/in/mpc0de](https://linkedin.com/in/mpc0de)
-🐙 GitHub: [github.com/mp-c0de](https://github.com/mp-c0de)
+- Email: mpcode@mpcode.dev
+- Website: [mpcode.dev](https://mpcode.dev/)
+- LinkedIn: [linkedin.com/in/mpc0de](https://linkedin.com/in/mpc0de)
+- GitHub: [github.com/mp-c0de](https://github.com/mp-c0de)
 
 ---
 
-*Built with ❤️ for COMP1549 coursework at University of Greenwich*
+*Built for COMP1549 coursework at University of Greenwich*
